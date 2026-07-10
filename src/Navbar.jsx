@@ -17,9 +17,12 @@ function Navbar () {
         <Link to="/Contacte" className="liens">CONTACTEZ-NOUS</Link>
          </div>
          <div className="btnnav">
-         <Butons texte= "POSULER"/>
-         <Butons texte= "DEPOSER"/>
-
+         <Link to="/Inscription">
+         <Butons texte= "INSCRIPTION"/>
+         </Link>
+         <Link to="/Connexion">
+         <Butons texte= "CONNEXION"/>
+         </Link>
          </div>
       </nav>
       </section>

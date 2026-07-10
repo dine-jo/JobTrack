@@ -1,0 +1,9 @@
+.footers {
+  display: flex;
+ 
+  justify-content: space-between;
+  
+  
+  background-color:  #3B82F6 ;
+  color: white;
+}

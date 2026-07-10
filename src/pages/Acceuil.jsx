@@ -1,34 +1,35 @@
 import { useState } from "react";
 
 import Butons from "../Butons";
-import image from "../assets/jobimg.jpeg";
+import "./Acceuil.css";
 import Tooggletext from "../assets/composants/Toggletext";
-
+import bg from "../assets/backjob.jpeg";
 import Footers from "../assets/composants/Footers";
 
 function Acceuil() {
   return (
     <section>
-      <section className="hook">
+      <section className="hook" style={{ backgroundImage: `url(${bg})` }}>
         <div className="porte">
-          <h1>JobTrack, emplois assurer</h1>
+          <h1> <strong>JobTrack</strong>, emplois assurer</h1>
           <p>
             JobTrack est un entreprise qui vous propose des emplois de votre
             choix et aussi lentretien d'embouche directement quand vous serriez
             selectionner afin de vous facilite les deplacemen unitile a vous
             employers et aussi employeurs
           </p>
-          <Butons texte="SERVICE" />
+          <Butons texte="SERVICES" />
         </div>
         <div>
-          <img src={image} alt="jobimg" />
+          
         </div>
       </section>
       <section className="apropos">
         <div>
           <h2>
-            A PROPOS <hr></hr>
+            A PROPOS 
           </h2>
+          <hr></hr>
           <p>
             JobTrack comme sont nom l'indique est un entreprise charger
             d'offrire des emplois au personne en besoins sans qu'il ne se
