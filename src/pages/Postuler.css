@@ -1,0 +1,85 @@
+.postuler {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.postuler h2 {
+  font-size: 28px;
+  color: #1f2937;
+}
+
+.postuler p {
+  color: #6b7280;
+  margin-bottom: 24px;
+}
+
+.recherche {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 30px;
+  font-size: 15px;
+  margin-bottom: 30px;
+  outline: none;
+}
+
+.recherche:focus {
+  border-color: #4f46e5;
+}
+
+.listeOffres {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  text-align: left;
+}
+
+.carteOffre {
+  background: #fff;
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s;
+}
+
+.carteOffre:hover {
+  transform: translateY(-3px);
+}
+
+.carteOffre h3 {
+  font-size: 18px;
+  color: #1f2937;
+}
+
+.entreprise {
+  color: #4f46e5;
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.tags {
+  display: flex;
+  gap: 10px;
+  margin: 12px 0;
+}
+
+.tags span {
+  background: #eef2ff;
+  color: #4f46e5;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.carteOffre button {
+  padding: 10px 24px;
+  background-color: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}

@@ -11,6 +11,8 @@ import Deposer from "./pages/Deposer";
 import Contacte from "./pages/Contacte";
 import Inscription from "./pages/Inscription";
 import Connexion from "./pages/Connexion";
+import Dashboard from "./pages/Dashboard";
+import ProtectedRoute from "./ProtectedRoute";
  
 
 function App() {
@@ -20,11 +22,24 @@ function App() {
     <Navbar/>
     <Routes>
       <Route path="/" element={<Acceuil/>}/>
-      <Route path="/Postuler" element={<Postuler/>}/>
-      <Route path="/Deposer" element={<Deposer/>}/>
+      <Route path="/Postuler" element={
+        <ProtectedRoute>
+          <Postuler/>
+        </ProtectedRoute>
+      }/>
+      <Route path="/Deposer" element={
+        <ProtectedRoute>
+          <Deposer/>
+        </ProtectedRoute>
+      }/>
       <Route path="/Contacte" element={<Contacte/>}/>
       <Route path="/Inscription" element={<Inscription/>}/>
       <Route path="/Connexion" element={<Connexion/>}/>
+      <Route path="/Dashboard" element={
+        <ProtectedRoute>
+          <Dashboard/>
+        </ProtectedRoute>
+      }/>
     </Routes>
     </BrowserRouter>
   );

@@ -116,3 +116,19 @@ img:hover {
 strong {
   color: #3B82F6;
 }
+
+.btnDeconnexion {
+  padding: 10px 24px;
+  background-color: transparent;
+  color: #dc2626;
+  border: 1.5px solid #dc2626;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btnDeconnexion:hover {
+  background-color: #dc2626;
+  color: white;
+}

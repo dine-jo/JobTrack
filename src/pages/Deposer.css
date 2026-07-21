@@ -1,0 +1,85 @@
+.deposer {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.deposer h2 {
+  font-size: 28px;
+  color: #1f2937;
+}
+
+.deposer p {
+  color: #6b7280;
+  margin-bottom: 24px;
+}
+
+.formdeposer {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  text-align: left;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.formdeposer label {
+  font-weight: 600;
+  font-size: 14px;
+  color: #333;
+}
+
+.formdeposer input,
+.formdeposer select,
+.formdeposer textarea {
+  padding: 12px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  font-family: inherit;
+}
+
+.formdeposer input:focus,
+.formdeposer select:focus,
+.formdeposer textarea:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+}
+
+.formdeposer button {
+  margin-top: 8px;
+  padding: 13px;
+  background-color: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.formdeposer button:hover {
+  background-color: #4338ca;
+}
+
+.succes {
+  color: #16a34a;
+  background: #dcfce7;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  margin: -4px 0 4px;
+}
+
+.erreur {
+  color: #dc2626;
+  background: #fee2e2;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  margin: -4px 0 4px;
+}
